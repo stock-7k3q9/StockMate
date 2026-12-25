@@ -104,4 +104,4 @@ All user data stays on the device under `localStorage`. Clearing browser site da
 
 ## License
 
-All rights reserved (add a license such as MIT if you plan to open-source this repository).
+All rights reserved.
