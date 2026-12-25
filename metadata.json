@@ -1,0 +1,6 @@
+{
+  "name": "Stock Count Tools",
+  "description": "Estimate pallet stock, compare counts with your system, scan barcodes, and work offline on Android and iOS.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
